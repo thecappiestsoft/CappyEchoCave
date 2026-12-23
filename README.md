@@ -1,5 +1,7 @@
 # KapiEchoCave – śpiewająca jaskinia
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiEchoCave na CappySoft.pl](https://cappysoft.pl/2026/12/23/kapiechocave/)
+
 **Aplikacja: https://app.cappysoft.pl/KapiEchoCave/**
 
 Kapibara Echo śpiewa krótką melodię, klasa ją powtarza, a jaskinia rozświetla się kryształami i otwiera przejście do kolejnej małej kapibary. Dla dzieci w wieku 5–9 lat, na tablicę, komputer, tablet i telefon.
