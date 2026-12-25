@@ -1,4 +1,4 @@
-/* KapiEchoCave – głos Echo, kryształy, pogłos jaskini i echo klasy. Nagranie klasy żyje kilka sekund w pamięci i znika. */
+/* CappyEchoCave – głos Echo, kryształy, pogłos jaskini i echo klasy. Nagranie klasy żyje kilka sekund w pamięci i znika. */
 (function (g) {
   const EC = g.EC, U = g.UCHO, D = EC.dz = { ctx: null, glos: .7, cicho: false };
   D.start = () => { if (!D.ctx) { const A = g.AudioContext || g.webkitAudioContext; if (!A) return; const c = D.ctx = new A(); D.out = c.createGain(); D.out.connect(c.destination); D.out.gain.value = D.glos; const n = c.sampleRate * 2.2 | 0, b = c.createBuffer(2, n, c.sampleRate); for (let k = 0; k < 2; k++) { const d = b.getChannelData(k); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3.2) * (i < 900 ? i / 900 : 1); } D.pog = c.createConvolver(); D.pog.buffer = b; const w = c.createGain(); w.gain.value = .55; D.pog.connect(w); w.connect(D.out); } if (D.ctx.state === 'suspended') D.ctx.resume(); };

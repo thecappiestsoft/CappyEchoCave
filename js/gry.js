@@ -1,4 +1,4 @@
-/* KapiEchoCave – zabawy. Każda ma krok(dt, w) i rysuj(c, V, t); w = { n: półton|null, sur, gl, stuk }. */
+/* CappyEchoCave – zabawy. Każda ma krok(dt, w) i rysuj(c, V, t); w = { n: półton|null, sur, gl, stuk }. */
 (function (g) {
   const EC = g.EC, KH = g.KH, S = EC.S, D = EC.dz, { kl, mi } = KH.mat, T = EC.tryby = {}; const med = a => { const b = [...a].sort((x, y) => x - y); return b.length ? b[b.length >> 1] : 0; };
   const rozwin = m => m.flatMap(q => q.sl != null ? [{ n: q.n, dl: 1, st: q.st }, { n: q.sl, dl: 1, st: q.st2 }] : [q]);

@@ -1,4 +1,4 @@
-/* KapiEchoCave – komnaty, motywy i porównywanie kształtu melodii. Czysta matematyka.
+/* CappyEchoCave – komnaty, motywy i porównywanie kształtu melodii. Czysta matematyka.
    Motyw to napis: cyfry 1–8 to kryształy (do–do), „_” wydłuża dźwięk, „~” to zjeżdżalnia między dwoma dźwiękami. */
 (function (g) {
   const EC = g.EC = g.EC || {}, GAMA = EC.GAMA = [60, 62, 64, 65, 67, 69, 71, 72];

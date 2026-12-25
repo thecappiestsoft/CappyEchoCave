@@ -1,4 +1,4 @@
-/* KapiEchoCave – rysowanie jaskini. Wysokość sceny to zawsze 900 jednostek. */
+/* CappyEchoCave – rysowanie jaskini. Wysokość sceny to zawsze 900 jednostek. */
 (function (g) {
   const EC = g.EC, KH = g.KH, { ell, p, rr, lin, at, los } = KH.R, INK = KH.INK, { kl, md, mi } = KH.mat, H = 900, S = EC.S = {};
   S.TEM = { wejscie: ['#3b4f8f', '#23305f', '#6b7fc0'], slizg: ['#2f7f97', '#184a63', '#62bdcf'], kukulka: ['#5a4a9c', '#33286a', '#9484d8'], krysztaly: ['#8a3f8f', '#4d2160', '#cf82cf'], krople: ['#2c6f8f', '#173f5c', '#6cc3dc'], jezioro: ['#1f7f7a', '#0f4a52', '#5fd0bd'], grzyby: ['#46783f', '#24482f', '#9ad07a'], final: ['#a8602f', '#5c2e2a', '#f3b25c'] };
