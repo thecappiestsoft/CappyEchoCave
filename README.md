@@ -1,6 +1,6 @@
 # CappyEchoCave – śpiewająca jaskinia
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyEchoCave na CappySoft.pl](https://cappysoft.pl/2026/12/23/kapiechocave/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyEchoCave na CappySoft.pl](https://cappysoft.pl/2026/12/23/cappyechocave/)
 
 **Aplikacja: https://app.cappysoft.pl/CappyEchoCave/**
 
